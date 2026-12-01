@@ -1,0 +1,9 @@
+code,name,category,price,stock
+T01,Python Programming,Textbooks,450.0,12
+T02,Data Structures,Textbooks,520.0,6
+N01,The Alchemist,Novels,299.0,10
+N02,Wings of Fire,Novels,250.0,0
+B01,Ruled Notebook 200pg,Notebooks,60.0,40
+R01,Oxford Dictionary,Reference,650.0,3
+123,harry potter,Novels,100.0,4
+6,Harry Potter,Novels,100.0,5
